@@ -1,0 +1,18 @@
+# Requirements pour Python Automation
+# CODE BY must4ph4 F4sk4
+
+# Aucune dépendance externe requise
+# Ce script utilise uniquement des modules de la bibliothèque standard Python :
+# - os (built-in)
+# - pathlib (built-in)
+# - shutil (built-in)
+
+# Version Python recommandée
+# python>=3.6
+
+# Si tu veux ajouter des fonctionnalités futures, voici des suggestions :
+# watchdog==3.0.0          # Pour surveiller les fichiers en temps réel
+# pillow==10.1.0           # Pour traiter les métadonnées d'images
+# PyPDF2==3.0.1            # Pour extraire du texte des PDF
+# python-magic==0.4.27     # Pour détecter le type de fichier par contenu
+# schedule==1.2.0          # Pour planifier l'exécution automatique
