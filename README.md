@@ -150,6 +150,7 @@ Organisation terminée !
 
 ---
 
+
 ## 📂 Structure du projet
 
 ### Version 1.0 (Simple)
